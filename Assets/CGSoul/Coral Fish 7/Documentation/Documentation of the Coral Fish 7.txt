@@ -1,0 +1,32 @@
+﻿Coral Fish 7
+
+
+This Fish Pack will help you make your underwater world more realistic.
+The pack contains 7 tropical fish.
+Each fish has an animation loop of 800 frames (duration 0-800, 30fps).
+
+
+The package contains the following fish:
+1 Clownfish Orange
+2 Double-Saddle
+3 Powder Blue Tang
+4 Yellow Tang
+5 Caranx fish
+6 Bannerfish
+7 Bicolor Angelfish
+
+
+Number of textures: 21 (each fish has 3 textures)
+Texture dimensions: 1024x1024 px
+Polygon count of Clownfish Orange: Tris:5478, Verts:2295
+Polygon count of Double-Saddle:      Tris:734,  Verts:385
+Polygon count of Powder Blue Tang:  Tris:1160, Verts:597
+Polygon count of Yellow Tang:           Tris:998,  Verts:501
+Polygon count of Caranx:                    Tris:358,  Verts:187
+Polygon count of Bannerfish:             Tris:2252, Verts:1174
+Polygon count of Bicolor Angelfish:   Tris:2642, Verts:1365
+Number of meshes/prefabs: 2
+Animation count: 1
+UV mapping: Yes
+LOD information (count, number of levels): no
+Types of materials and texture maps (e.g., PBR): Shader Standart. Albedo, Metallic, Normal map
